@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Gesture Control</title>
+    <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+
+<h1>Gesture Control System</h1>
+
+<div class="section">
+    <h2>Live Prediction</h2>
+    <button onclick="startLive()">Start Live</button>
+    <button onclick="stopLive()">Stop Live</button>
+
+    <video id="video" autoplay></video>
+    <h3>Gesture: <span id="currentGesture">None</span></h3>
+</div>
+
+<div class="section">
+    <h2>Gestures</h2>
+    <ul id="gestureList"></ul>
+    <input id="newGesture" placeholder="Add gesture">
+    <button onclick="addGesture()">Add</button>
+</div>
+
+<div class="section">
+    <h2>Controls</h2>
+    <table id="controlTable"></table>
+
+    <h3>Assign Control</h3>
+    <select id="controlGesture"></select>
+    <select id="controlType">
+        <option value="key">Key</option>
+        <option value="shortcut">Shortcut</option>
+        <option value="llm_task">LLM Task</option>
+    </select>
+    <input id="controlValue" placeholder="Value">
+    <button onclick="saveControl()">Save</button>
+</div>
+
+<div class="section">
+    <h2>Recording</h2>
+    <button onclick="startRecord()">Start Record</button>
+    <button onclick="stopRecord()">Stop Record</button>
+</div>
+
+<div class="section">
+    <h2>Training</h2>
+    <button onclick="trainModel()">Train Model</button>
+</div>
+
+<script src="/static/script.js"></script>
+</body>
+</html>
